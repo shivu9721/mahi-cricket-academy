@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://shivu9721.github.io/mahi-cricket-academy/sitemap.xml
